@@ -26,7 +26,7 @@ I'd love to connect with people and companies who will push me to break my own b
 
 > *"Hard work beats talent when talent doesn't work hard."*
 
--  Currently studying **Artificial Intelligence**
+-  Examining **Artificial Intelligence**
 -  Building **Amazon Pulse**, an Amazon deforestation tracker, for the NASA Space Apps Challenge 2026
 -  Active in hackathons and competitions
 -  Open to connecting with people and teams who value hard work
